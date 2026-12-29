@@ -1,0 +1,17 @@
+# Android Studio and local SDK settings
+.idea/
+*.iml
+local.properties
+.externalNativeBuild/
+.cxx/
+
+# Gradle and Kotlin
+.gradle/
+.kotlin/
+build/
+
+# Signing keys and local credentials
+*.jks
+*.keystore
+keystore.properties
+.env

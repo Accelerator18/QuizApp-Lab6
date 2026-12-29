@@ -1,0 +1,56 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5FF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:padding="28dp">
+
+        <TextView
+            android:id="@+id/progress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#4641B3"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            tools:text="Вопрос 1 из 5" />
+
+        <TextView
+            android:id="@+id/question"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="20dp"
+            android:accessibilityLiveRegion="polite"
+            android:textColor="#191B40"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            tools:text="Какое ключевое слово используется для создания неизменяемой переменной?" />
+
+        <Button
+            android:id="@+id/answer_one"
+            style="@style/QuizButton"
+            tools:text="var" />
+
+        <Button
+            android:id="@+id/answer_two"
+            style="@style/QuizButton"
+            tools:text="val" />
+
+        <Button
+            android:id="@+id/answer_three"
+            style="@style/QuizButton"
+            tools:text="let" />
+
+        <Button
+            android:id="@+id/answer_four"
+            style="@style/QuizButton"
+            tools:text="const" />
+    </LinearLayout>
+</ScrollView>
